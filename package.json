@@ -1,0 +1,1 @@
+{"name":"monki-arena","private":true,"scripts":{"start":"node arena.mjs","test":"node test.mjs"},"dependencies":{"ws":"^8.23.4"}}

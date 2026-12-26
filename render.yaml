@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: monki-arena
+    runtime: node
+    rootDir: Server
+    plan: free
+    buildCommand: npm ci
+    startCommand: node arena.mjs
+    healthCheckPath: /
